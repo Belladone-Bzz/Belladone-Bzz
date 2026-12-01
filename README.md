@@ -10,6 +10,15 @@ Formerly a biology teacher, I am now training in computer science. A vast world 
 
 When I'm not coding, there's a good chance you'll find me reading (science fiction, fantasy, sociology), playing video games, climbing, or drinking a beer while playing board games with my friends. 
 
+## :open_file_folder: Personal projects
+#### Global Game Jam
+- **Description :** *The Global Game Jam is a 48-hour video game creation event based on a given theme, which takes place every year. It is the perfect opportunity for developers, artists, game designers, and anyone else who is curious to get together and put their talents to the test by creating an original game concept in record time.*
+- **Date : 01/28/26 - 01/30/26**
+
+#### [JDR_website](https://github.com/Belladone-Bzz/JDR_website)
+ - **Description :** *In this project, I created a website for my "Donjons and Chatons" JDR sessions with my friends.*
+ - **Language:** *JavaScript - HTML - CSS* 
+
 ## :open_file_folder: School projects
 #### [C_library](https://github.com/Belladone-Bzz/C_library)
 - **Description :** *The aim of this project was to help me understand how the libc library functions work, how to recreate them myself, and how to use them correctly.*
@@ -44,7 +53,7 @@ When I'm not coding, there's a good chance you'll find me reading (science ficti
 
 #### [Inception](https://github.com/Belladone-Bzz/Inception)
  - **Description :** *In this project, I set up a complete infrastructure using Docker Compose, creating and managing multiple containerized services including NGINX with SSL/TLS, WordPress with php-fpm, and MariaDB.*
- - **Language:** *Bash - Makefile*
+ - **Language:** *Bash - Makefile - Dockerfile*
 
 #### [PacMan](https://github.com/jolyne-mangeot/Pac-man)
  - **Description :** *In this project, we recreated the famous arcade game Pac-Man with a modern Python codebase, a clean project structure, and a deployable build.*
@@ -54,16 +63,6 @@ When I'm not coding, there's a good chance you'll find me reading (science ficti
  - **Description :** *In this project, I orchestrate multiple coders competing for limited USB dongles using POSIX threads, mutexes, and smart scheduling to master resource synchronization.*
  - **Language:** *C - Makefile*
 
-## :open_file_folder: Personal projects
-#### Global Game Jam
-- **Description :** *The Global Game Jam is a 48-hour video game creation event based on a given theme, which takes place every year. It is the perfect opportunity for developers, artists, game designers, and anyone else who is curious to get together and put their talents to the test by creating an original game concept in record time.*
-- **Date : 01/28/26 - 01/30/26**
-
-#### [JDR_website](https://github.com/Belladone-Bzz/JDR_website)
- - **Description :** *In this project, I created a website for my "Donjons and Chatons" JDR sessions with my friends.*
- - **Language:** *JavaScript - HTML - CSS* 
-
-
-
-
-
+#### [Call_Me_Maybe](https://github.com/Belladone-Bzz/Call_me_maybe)
+ - **Description :** *This project introduces function calling in LLM by building a system that translates natural language prompts into structured function calls with typed arguments.*
+ - **Language:** *Python - Makefile*
